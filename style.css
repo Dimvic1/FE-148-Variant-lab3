@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8fbfb;
+}
+
+.container {
+    width: 70%;
+    margin: 5vh auto;
+    text-align: center;
+}
+
+header {
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    background-color: #73d4eb;
+}
+
+.left,
+.center,
+.right {
+    height: 65vh;
+}
+
+.right {
+    width: 30%;
+    background-color: #ed94f2;
+    box-sizing: border-box;
+    padding: 20px;
+    line-height: 1.5;
+    align-content: center;
+}
+
+footer {
+    width: 100%;
+    height: 60px;
+    line-height: 60px;
+    background-color: #f8e1ac;
+}
+
+.left {
+    width: 30%;
+    background-color: #95f3ac;
+}
+
+.center {
+    width: 40%;
+    background-color: #f4f78d;
+}
+
+.right {
+    width: 30%;
+    background-color: #ed94f2;
+}
+
+footer {
+    width: 100%;
+    height: 45px;
+    line-height: 45px;
+    background-color: #f8e1ac;
+}
+
+.left img,
+.center img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+/* Float */
+
+.float-layout .left,
+.float-layout .center,
+.float-layout .right {
+    float: left;
+}
+
+.float-layout main::after {
+    content: "";
+    display: block;
+    clear: both;
+}
+
+
+/* Flex */
+
+.flex-layout main {
+    display: flex;
+}
+
+
